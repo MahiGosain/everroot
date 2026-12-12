@@ -1,0 +1,11 @@
+EVERROOT — QUICK START (WINDOWS)
+
+One-time Supabase setup:
+1. Create/open the Supabase project.
+2. Run supabase\schema.sql in the project's SQL Editor.
+3. Copy server\.env.example to server\.env and enter the Project URL and public publishable API key from the Supabase project.
+4. Run .\START-EVERROOT.ps1 in PowerShell.
+
+The app starts at http://localhost:3000. In Supabase Auth → URL Configuration, use http://localhost:3000 as the Site URL and allow http://localhost:3000/** as a redirect URL. Node.js 20+ is required; npm downloads, PostgreSQL installation and Groq are not required. Groq is optional for generated AI responses.
+
+Never put a service-role or secret key in server\.env.
