@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Everroot 🌱
 
 Grow your goals, one small win at a time. Each goal gets its own tree, tasks live on a month calendar, and completing part of a day’s plan still earns growth.
@@ -50,6 +49,3 @@ User accounts and calendar data live in your Supabase project. The `.data` folde
 - `supabase/schema.sql`: tables, indexes, grants, and user-isolated RLS policies.
 - `START-EVERROOT.ps1`: Windows startup script.
 - `client/src/App.jsx` and `server/src/`: original React/Express implementation retained as reference code.
-=======
-# everroot
->>>>>>> 72ca5c754f482e808ad98d4ad2ee37be23eec7be
